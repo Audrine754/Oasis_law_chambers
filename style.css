@@ -575,3 +575,138 @@ body.leaving { opacity: 0; transition: opacity 0.25s; }
 @media (hover: none) {
   .grid > div:hover, .member:hover, .vm > div:hover { transform: none; }
 } 
+header.top {
+  background: #fff !important;
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header.top .brand img {
+  height: 55px !important;
+  width: auto !important;
+  display: block;
+}
+
+header.top .menu {
+  display: flex !important;
+  gap: 35px;
+}
+
+header.top .menu a {
+  color: #555;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  background: none !important;
+  padding: 0;
+}
+
+header.top .menu a:hover,
+header.top .menu a.active {
+  color: #29abe2;
+}
+header.top .brand,
+header.top .brand img {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+} 
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+  background:
+    linear-gradient(rgba(10, 25, 50, 0.75), rgba(10, 25, 50, 0.75)),
+    url("images/hero.jpg") center / cover no-repeat;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 900px;
+}
+
+.hero-welcome {
+  color: #29abe2;
+  font-size: 2.3rem;
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+.hero-line {
+  display: block;
+  width: 100px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.5);
+  margin: 20px auto 40px !important;
+  align-self: center;
+}
+
+.hero-title {
+  color: #fff;
+  font-size: clamp(1.8rem, 4.5vw, 3.5rem) !important;
+  font-weight: 700;
+  letter-spacing: 8px;
+  white-space: nowrap;
+  max-width: none !important;
+  width: auto !important;
+  margin: 0 0 30px;
+  text-align: center;
+}
+
+.hero-text {
+  color: #e6e9ef;
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 45px;
+  padding: 15px 24px;
+  background: #29abe2;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: background 0.3s;
+}
+
+.hero-btn:hover {
+  background: #1d8fc0;
+}
+
+.hero-btn span {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .hero-welcome { font-size: 1.5rem; }
+  .hero-title { font-size: 2rem; letter-spacing: 4px; }
+  .hero-text { font-size: 1rem; }
+}
+.caption.welcome .btn {
+  margin-top: 40px;
+} 
+@media (max-width: 768px) {
+  .hero-welcome { font-size: 1.5rem; }
+  .hero-title { letter-spacing: 3px; white-space: normal; }
+  .hero-text { font-size: 1rem; }
+}
